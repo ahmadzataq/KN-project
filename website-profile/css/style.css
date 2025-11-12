@@ -1,0 +1,23 @@
+html {
+
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  padding-top: 70px;
+}
+
+section {
+  padding-top: 5rem;
+  padding-bottom: 20rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+.rounded-circle,
+.card-img-top {
+  border: 3px solid #eeeeee7f; 
+}
